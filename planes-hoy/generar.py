@@ -366,28 +366,29 @@ def rango_finde(vie, dom, corto=False):
     return f'del viernes {vie.day} de {MESES[vie.month - 1]} al domingo {dom.day} de {MESES[dom.month - 1]}'
 
 
-def generar_finde(evs, hoy, leido, textos):
+def generar_finde(evs, hoy, leido, textos, eventos_wn=None):
+    """Agenda completa del finde con los planes de WannaNow (València ciudad).
+    Si Supabase no responde, deja la página tal como estaba."""
     tpl_path = os.path.join(AQUI, 'plantilla_finde.html')
     if not os.path.exists(tpl_path):
         return
+    sys.path.insert(0, AQUI)
+    import finde_wannanow as FW
     vie, dom = fin_de_semana(hoy)
-    desde = max(hoy, vie)
-    destacados = destacados_finde(desde, dom)
-    elegidos = elegir_finde(evs, desde, dom, textos)
-    if destacados:
-        elegidos = quitar_duplicados(elegidos, destacados)[:max(0, 8 - len(destacados))]
+    agenda, total = FW.generar(vie, dom, hoy, eventos_wn)
     corto, largo = rango_finde(vie, dom, True), rango_finde(vie, dom)
     ul = lambda xs: '                    <ul>\n' + '\n'.join(f'                        <li>{x}</li>' for x in xs) + '\n                    </ul>'
     larga = f'{DIAS[hoy.weekday()]} {hoy.day} de {MESES[hoy.month - 1]}'
     rep = {
-        '{{TITLE}}': 'Qué hacer este fin de semana en Valencia | WannaNow',
-        '{{DESC}}': 'Planes para este fin de semana en Valencia: agenda del viernes al domingo, mercadillos, museos gratis y lo que pasa ahora en la app WannaNow. Se actualiza cada mañana.',
+        '{{TITLE}}': f'Qué hacer este fin de semana en Valencia ({corto}) | WannaNow',
+        '{{DESC}}': f'{total} planes para este fin de semana en Valencia, {largo}: conciertos, teatro, tardeo, mercadillos, exposiciones y planes en familia. Filtra por día, hora y categoría.',
         '{{LABEL}}': f'Fin de semana · {corto}',
+        '{{LEAD}}': (f'Todos los planes de WannaNow para el fin de semana en València, {largo}: <strong>{total} planes</strong> entre conciertos, teatro, tardeo, mercadillos, exposiciones y planes en familia. '
+                     'Filtra por día, por la hora a la que empiezan y por categoría. La lista se revisa cada mañana; en la app WannaNow lo ves <strong>en tiempo real</strong>.'),
         '{{RANGO}}': largo,
         '{{FECHA_ACT}}': f'{larga} de {hoy.year}',
-        '{{FECHA_CORTA_MIN}}': f'{leido.day} de {MESES[leido.month - 1]} de {leido.year}',
         '{{ISO}}': hoy.isoformat(),
-        '{{EVENTOS}}': '\n'.join([tarjeta_destacado(d, desde) for d in destacados] + [tarjeta_finde(e, vie, dom, textos) for e in elegidos]) + schema_destacados(destacados) or '                <article><p>Esta semana la agenda municipal todavía no tiene actividades destacadas para el fin de semana. Mira lo que está pasando en la app.</p></article>',
+        '{{AGENDA}}': agenda,
         '{{BLOQUE_SAB}}': ul(BLOQUES[5]),
         '{{BLOQUE_DOM}}': ul(BLOQUES[6]),
     }
@@ -403,7 +404,7 @@ def generar_finde(evs, hoy, leido, textos):
         t2 = re.sub(r'(<loc>https://wannanow.app/que-hacer-fin-de-semana-valencia/</loc>\s*<lastmod>)[0-9-]+', r'\g<1>' + hoy.isoformat(), t)
         if t2 != t:
             open(sm, 'w', encoding='utf-8').write(t2)
-    print('Fin de semana ok |', corto, '|', [e['titulo'] for e in elegidos])
+    print('Fin de semana ok |', corto, '|', total, 'planes de WannaNow')
 
 
 # ─────────────────────────── ENGLISH (/en/things-to-do-valencia-today/) ───────────────────────────
