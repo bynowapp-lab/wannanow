@@ -283,7 +283,13 @@ def main():
     except Exception as ex:
         print('Aviso: no se pudo generar la versión en inglés:', ex)
     try:
-        generar_finde(evs, hoy, leido, textos)
+        # Fin de semana: se renueva el lunes (fin de semana siguiente) y se actualiza el jueves.
+        # Una ejecución manual (FINDE_FORZAR=true) o la falta de la página también la generan.
+        pag_finde = os.path.join(RAIZ, 'que-hacer-fin-de-semana-valencia', 'index.html')
+        if hoy.weekday() in (0, 3) or os.environ.get('FINDE_FORZAR') == 'true' or not os.path.exists(pag_finde):
+            generar_finde(evs, hoy, leido, textos)
+        else:
+            print('Fin de semana: hoy no toca (se renueva el lunes y se actualiza el jueves)')
     except Exception as ex:
         print('Aviso: no se pudo generar la página del fin de semana:', ex)
 
@@ -384,7 +390,7 @@ def generar_finde(evs, hoy, leido, textos, eventos_wn=None):
         '{{DESC}}': f'{total} planes para este fin de semana en Valencia, {largo}: conciertos, teatro, tardeo, mercadillos, exposiciones y planes en familia. Filtra por día, hora y categoría.',
         '{{LABEL}}': f'Fin de semana · {corto}',
         '{{LEAD}}': (f'Todos los planes de WannaNow para el fin de semana en València, {largo}: <strong>{total} planes</strong> entre conciertos, teatro, tardeo, mercadillos, exposiciones y planes en familia. '
-                     'Filtra por día, por la hora a la que empiezan y por categoría. La lista se revisa cada mañana; en la app WannaNow lo ves <strong>en tiempo real</strong>.'),
+                     'Filtra por día, por la hora a la que empiezan y por categoría. La lista se renueva cada lunes y se actualiza los jueves; en la app WannaNow lo ves <strong>en tiempo real</strong>.'),
         '{{RANGO}}': largo,
         '{{FECHA_ACT}}': f'{larga} de {hoy.year}',
         '{{ISO}}': hoy.isoformat(),
