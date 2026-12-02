@@ -1,0 +1,28 @@
+name: Menú v3 (Agenda y Apps)
+
+# Añade «Agenda de Valencia» y «Apps de planes en Valencia» al menú hamburguesa de las páginas en español.
+# Se lanza solo al subir .github/scripts/menu_v3.py, o a mano (Run workflow).
+on:
+  push:
+    branches: [main]
+    paths: ['.github/scripts/menu_v3.py']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  menu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Actualizar menús
+        run: python3 .github/scripts/menu_v3.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Menú: «Agenda de Valencia» y «Apps de planes en Valencia» en el menú hamburguesa"
+          git pull --rebase
+          git push
