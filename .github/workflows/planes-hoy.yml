@@ -18,6 +18,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Generar la página del día
+        env:
+          FINDE_FORZAR: ${{ github.event_name == 'workflow_dispatch' }}
         run: python planes-hoy/generar.py
       - name: Guardar cambios
         run: |
