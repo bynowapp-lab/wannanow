@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-04",
+ "leido": "2026-12-05",
  "eventos": [
   {
    "titulo": "Museo de Prehistoria de València - Actividades",
@@ -51,20 +51,6 @@
    "slug": "exposicion-jaume-i-regnar-el-futur-muvim"
   },
   {
-   "titulo": "Feria de atracciones de Navidad",
-   "cat": "FERIAS",
-   "ini": "2026-11-27",
-   "fin": "2027-01-24",
-   "slug": "feria-de-atracciones-de-navidad-26-27"
-  },
-  {
-   "titulo": "MERCADOS NAVIDEÑOS DE VALÈNCIA",
-   "cat": "FERIAS",
-   "ini": "2026-11-27",
-   "fin": "2027-01-06",
-   "slug": "mercados-navidenos-de-valencia-26-27"
-  },
-  {
    "titulo": "Navidad en el Mercado de Colón",
    "cat": "NAVIDAD",
    "ini": "2026-12-09",
@@ -72,32 +58,25 @@
    "slug": "navidad-en-el-mercado-de-colon-26-27"
   },
   {
-   "titulo": "Navidad en los Centros Culturales",
+   "titulo": "Navidad en los Centros Municipales de Juventud",
    "cat": "NAVIDAD",
-   "ini": "2026-12-12",
-   "fin": "2027-01-13",
-   "slug": "navidad-en-los-centros-culturales-26-27"
+   "ini": "2026-12-01",
+   "fin": "2026-12-23",
+   "slug": "navidad-en-los-centros-municipales-de-juventud-2026"
   },
   {
-   "titulo": "Navidad en las Bibliotecas Municipales",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-23",
-   "fin": "2026-12-30",
-   "slug": "navidad-en-las-bibliotecas-municipales-2026"
+   "titulo": "Navidad en los Museos Municipales",
+   "cat": "MUSEOS MUNICIPALES",
+   "ini": "2026-12-05",
+   "fin": "2027-01-10",
+   "slug": "navidad-en-los-museos-municipales-26-27"
   },
   {
-   "titulo": "La música enciende la Navidad",
-   "cat": "ESPECTÁCULOS",
-   "ini": "2026-12-04",
-   "fin": "2027-01-06",
-   "slug": "la-musica-enciende-la-navidad-26-27"
-  },
-  {
-   "titulo": "Carrusel, pista de patinaje, noria y tren infantil",
-   "cat": "NAVIDAD",
+   "titulo": "Feria de atracciones de Navidad",
+   "cat": "FERIAS",
    "ini": "2026-11-27",
-   "fin": "2027-01-06",
-   "slug": "carrusel-pista-de-patinatge-i-tren-de-nadal-26-27"
+   "fin": "2027-01-24",
+   "slug": "feria-de-atracciones-de-navidad-26-27"
   },
   {
    "titulo": "Museo de las Ciencias - Programación",
@@ -191,25 +170,18 @@
    "slug": "cc-escorxador-programacion-2025-26"
   },
   {
-   "titulo": "Navidad en las pedanías",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-19",
+   "titulo": "Museu de la Mar - Casa dels Bous: visitas guiadas gratuitas",
+   "cat": "MUSEOS MUNICIPALES",
+   "ini": "2026-12-05",
+   "fin": "2026-12-26",
+   "slug": "museu-de-la-mar-casa-dels-bous-visitas-guiadas-gratuitas"
+  },
+  {
+   "titulo": "MERCADOS NAVIDEÑOS DE VALÈNCIA",
+   "cat": "FERIAS",
+   "ini": "2026-11-27",
    "fin": "2027-01-06",
-   "slug": "navidad-en-las-pedanias-26-27"
-  },
-  {
-   "titulo": "Navidad en el Palau de la Música",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-13",
-   "fin": "2026-12-30",
-   "slug": "navidad-en-el-palau-de-la-m%C3%BAsica-2026"
-  },
-  {
-   "titulo": "Bibliotecas Municipales: programación de diciembre",
-   "cat": "AGENDA INFANTIL",
-   "ini": "2026-12-01",
-   "fin": "2026-12-30",
-   "slug": "biblioteques-municipals-programacio-mensual"
+   "slug": "mercados-navidenos-de-valencia-26-27"
   },
   {
    "titulo": "La Navidad llega a la Devesa",
@@ -219,11 +191,18 @@
    "slug": "la-navidad-llega-a-la-devesa-26-27"
   },
   {
-   "titulo": "Museu de la Mar - Casa dels Bous: visitas guiadas gratuitas",
-   "cat": "MUSEOS MUNICIPALES",
-   "ini": "2026-12-05",
-   "fin": "2026-12-26",
-   "slug": "museu-de-la-mar-casa-dels-bous-visitas-guiadas-gratuitas"
+   "titulo": "Actividades navideñas en Mercados Municipales",
+   "cat": "NAVIDAD",
+   "ini": "2027-12-05",
+   "fin": "2027-12-05",
+   "slug": "actividades-navidenas-en-mercados-municipales-26-27"
+  },
+  {
+   "titulo": "CC Alqueria d'Albors - Programación de diciembre",
+   "cat": "CINE",
+   "ini": "2026-12-01",
+   "fin": "2026-12-31",
+   "slug": "cc-alqueria-albors"
   },
   {
    "titulo": "Fundación Cañada Blanch – Programación cultural",
@@ -289,18 +268,39 @@
    "slug": "cc-reina-121-programacion"
   },
   {
-   "titulo": "Navidad en los Museos Municipales",
-   "cat": "MUSEOS MUNICIPALES",
-   "ini": "2026-12-05",
-   "fin": "2027-01-10",
-   "slug": "navidad-en-los-museos-municipales-26-27"
+   "titulo": "Carrusel, pista de patinaje, noria y tren infantil",
+   "cat": "NAVIDAD",
+   "ini": "2026-11-27",
+   "fin": "2027-01-06",
+   "slug": "carrusel-pista-de-patinatge-i-tren-de-nadal-26-27"
   },
   {
-   "titulo": "Navidad en los Centros Municipales de Juventud",
+   "titulo": "Navidad en el Palau de la Música",
    "cat": "NAVIDAD",
-   "ini": "2026-12-01",
-   "fin": "2026-12-23",
-   "slug": "navidad-en-los-centros-municipales-de-juventud-2026"
+   "ini": "2026-12-13",
+   "fin": "2026-12-30",
+   "slug": "navidad-en-el-palau-de-la-m%C3%BAsica-2026"
+  },
+  {
+   "titulo": "Actividades navideñas gratuitas de Turismo",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-12",
+   "fin": "2027-01-04",
+   "slug": "actividades-navidenas-gratuitas-de-turismo-26-27"
+  },
+  {
+   "titulo": "Barco de la Navidad en La Marina",
+   "cat": "NAVIDAD DESTACADA",
+   "ini": "2026-12-05",
+   "fin": "2027-01-04",
+   "slug": "barco-de-la-navidad-en-la-marina-26-27"
+  },
+  {
+   "titulo": "Belenes municipales",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-04",
+   "fin": "2027-01-06",
+   "slug": "belenes-municipales-26-27"
   },
   {
    "titulo": "Teatro Flumen - Programación",
@@ -373,11 +373,116 @@
    "slug": "concerts-de-tardor-2026"
   },
   {
-   "titulo": "Programación infantil y juvenil en Navidad",
+   "titulo": "Navidad en las Bibliotecas Municipales",
    "cat": "NAVIDAD",
-   "ini": "2026-12-18",
-   "fin": "2027-01-02",
-   "slug": "programaci%C3%B3n-infantil-y-juvenil-en-navidad-26-27"
+   "ini": "2026-12-23",
+   "fin": "2026-12-30",
+   "slug": "navidad-en-las-bibliotecas-municipales-2026"
+  },
+  {
+   "titulo": "Navidad en las pedanías",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-19",
+   "fin": "2027-01-06",
+   "slug": "navidad-en-las-pedanias-26-27"
+  },
+  {
+   "titulo": "La música enciende la Navidad",
+   "cat": "ESPECTÁCULOS",
+   "ini": "2026-12-04",
+   "fin": "2027-01-06",
+   "slug": "la-musica-enciende-la-navidad-26-27"
+  },
+  {
+   "titulo": "Sala de exposiciones 'Edificio del Reloj' - Programación",
+   "cat": "EXPOSICIONES",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "sala-exposicions-edifici-del-rellotge"
+  },
+  {
+   "titulo": "RUTA CULTURAL 'ANILLO CICLISTA'",
+   "cat": "RUTAS CULTURALES",
+   "ini": "2026-01-03",
+   "fin": "2026-12-31",
+   "slug": "ruta-cultural-anell-ciclista"
+  },
+  {
+   "titulo": "Feria de València - Agenda de eventos",
+   "cat": "FERIAS",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "fira-de-valencia-agenda"
+  },
+  {
+   "titulo": "Bombas Gens Centre d'Arts Digitals - Actividades",
+   "cat": "EXPOSICIONES",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "bombas-gens-centre-d-arts-digitals-cas"
+  },
+  {
+   "titulo": "Museo Iluziona",
+   "cat": "OCIO ALTERNATIVO",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "museo-iluziona-cas"
+  },
+  {
+   "titulo": "Casa de la Ciència del CSIC - Programación",
+   "cat": "CONFERENCIAS",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "casa-de-la-ciencia-del-csic-programacion"
+  },
+  {
+   "titulo": "Instituto Interuniversitario López Piñero - Programación",
+   "cat": "EXPOSICIONES",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "institut-interuniversitari-lopez-pinero-programacio"
+  },
+  {
+   "titulo": "Jimmy Glass Jazz - Programación",
+   "cat": "MÚSICA",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "jimmy-glass-jazz-programacio"
+  },
+  {
+   "titulo": "Hemisfèric - Programación",
+   "cat": "CINE",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "hemisferic-ciutat-arts-i-ciencies-programacio"
+  },
+  {
+   "titulo": "Palau de la Música - Programación de diciembre",
+   "cat": "MÚSICA",
+   "ini": "2026-12-01",
+   "fin": "2026-12-30",
+   "slug": "palau-de-la-musica-programacion-2026"
+  },
+  {
+   "titulo": "Exposición 'El poverello de Asís bajo la mirada de José Benlliure'",
+   "cat": "EXPOSICIONES",
+   "ini": "2026-10-27",
+   "fin": "2027-01-17",
+   "slug": "exposicion-el-poverello-de-asis-jose-benlliure"
+  },
+  {
+   "titulo": "Centro de interpretación adaptado 'Més que unes Torres'",
+   "cat": "OCIO ALTERNATIVO",
+   "ini": "2026-10-23",
+   "fin": "2027-01-10",
+   "slug": "centro-de-interpretacion-adaptado-mes-que-unes-torres"
+  },
+  {
+   "titulo": "Bibliotecas Municipales: programación de diciembre",
+   "cat": "AGENDA INFANTIL",
+   "ini": "2026-12-01",
+   "fin": "2026-12-30",
+   "slug": "biblioteques-municipals-programacio-mensual"
   },
   {
    "titulo": "Conciertos de Navidad",
@@ -385,6 +490,34 @@
    "ini": "2026-12-23",
    "fin": "2027-01-04",
    "slug": "conciertos-de-navidad-26-27"
+  },
+  {
+   "titulo": "Programación infantil y juvenil en Navidad",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-18",
+   "fin": "2027-01-02",
+   "slug": "programaci%C3%B3n-infantil-y-juvenil-en-navidad-26-27"
+  },
+  {
+   "titulo": "La carta a los Reyes Magos",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-03",
+   "fin": "2027-01-06",
+   "slug": "la-carta-a-los-reyes-magos-26-27"
+  },
+  {
+   "titulo": "Exposición 'La imagen del rey Jaume I' - Museo de Historia",
+   "cat": "EXPOSICIONES",
+   "ini": "2026-10-14",
+   "fin": "2027-02-07",
+   "slug": "exposicion-la-imagen-del-rey-jaume-i-museo-de-historia"
+  },
+  {
+   "titulo": "Nadal DiverActiu 2026",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-28",
+   "fin": "2027-01-04",
+   "slug": "nadal-diveractiu-2026-27"
   },
   {
    "titulo": "Carme Teatre - Programación",
@@ -471,13 +604,6 @@
    "slug": "xxxii-premio-de-pintura-ciutat-d-algemesi"
   },
   {
-   "titulo": "CIRCOS DE NAVIDAD EN VALÈNCIA",
-   "cat": "CIRCO",
-   "ini": "2026-11-21",
-   "fin": "2027-01-24",
-   "slug": "circos-de-navidad-en-valencia-2026-2027"
-  },
-  {
    "titulo": "CENTROS CULTURALES MUNICIPALES",
    "cat": "AGENDA INFANTIL",
    "ini": "2026-12-01",
@@ -492,111 +618,6 @@
    "slug": "oficina-de-l-energia-actividades-gratuitas"
   },
   {
-   "titulo": "Barco de la Navidad en La Marina",
-   "cat": "NAVIDAD DESTACADA",
-   "ini": "2026-12-05",
-   "fin": "2027-01-04",
-   "slug": "barco-de-la-navidad-en-la-marina-26-27"
-  },
-  {
-   "titulo": "La carta a los Reyes Magos",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-03",
-   "fin": "2027-01-06",
-   "slug": "la-carta-a-los-reyes-magos-26-27"
-  },
-  {
-   "titulo": "Sala de exposiciones 'Edificio del Reloj' - Programación",
-   "cat": "EXPOSICIONES",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "sala-exposicions-edifici-del-rellotge"
-  },
-  {
-   "titulo": "RUTA CULTURAL 'ANILLO CICLISTA'",
-   "cat": "RUTAS CULTURALES",
-   "ini": "2026-01-03",
-   "fin": "2026-12-31",
-   "slug": "ruta-cultural-anell-ciclista"
-  },
-  {
-   "titulo": "Feria de València - Agenda de eventos",
-   "cat": "FERIAS",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "fira-de-valencia-agenda"
-  },
-  {
-   "titulo": "Bombas Gens Centre d'Arts Digitals - Actividades",
-   "cat": "EXPOSICIONES",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "bombas-gens-centre-d-arts-digitals-cas"
-  },
-  {
-   "titulo": "Museo Iluziona",
-   "cat": "OCIO ALTERNATIVO",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "museo-iluziona-cas"
-  },
-  {
-   "titulo": "Casa de la Ciència del CSIC - Programación",
-   "cat": "CONFERENCIAS",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "casa-de-la-ciencia-del-csic-programacion"
-  },
-  {
-   "titulo": "Instituto Interuniversitario López Piñero - Programación",
-   "cat": "EXPOSICIONES",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "institut-interuniversitari-lopez-pinero-programacio"
-  },
-  {
-   "titulo": "Jimmy Glass Jazz - Programación",
-   "cat": "MÚSICA",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "jimmy-glass-jazz-programacio"
-  },
-  {
-   "titulo": "Hemisfèric - Programación",
-   "cat": "CINE",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "hemisferic-ciutat-arts-i-ciencies-programacio"
-  },
-  {
-   "titulo": "Exposición 'La imagen del rey Jaume I' - Museo de Historia",
-   "cat": "EXPOSICIONES",
-   "ini": "2026-10-14",
-   "fin": "2027-02-07",
-   "slug": "exposicion-la-imagen-del-rey-jaume-i-museo-de-historia"
-  },
-  {
-   "titulo": "Exposición 'El poverello de Asís bajo la mirada de José Benlliure'",
-   "cat": "EXPOSICIONES",
-   "ini": "2026-10-27",
-   "fin": "2027-01-17",
-   "slug": "exposicion-el-poverello-de-asis-jose-benlliure"
-  },
-  {
-   "titulo": "Centro de interpretación adaptado 'Més que unes Torres'",
-   "cat": "OCIO ALTERNATIVO",
-   "ini": "2026-10-23",
-   "fin": "2027-01-10",
-   "slug": "centro-de-interpretacion-adaptado-mes-que-unes-torres"
-  },
-  {
-   "titulo": "Actividades navideñas gratuitas de Turismo",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-12",
-   "fin": "2027-01-04",
-   "slug": "actividades-navidenas-gratuitas-de-turismo-26-27"
-  },
-  {
    "titulo": "II ciclo 'Música als Museus'",
    "cat": "MÚSICA",
    "ini": "2026-11-12",
@@ -604,11 +625,18 @@
    "slug": "ii-ciclo-musica-als-museus"
   },
   {
-   "titulo": "Palau de la Música - Programación de diciembre",
-   "cat": "MÚSICA",
-   "ini": "2026-12-01",
-   "fin": "2026-12-30",
-   "slug": "palau-de-la-musica-programacion-2026"
+   "titulo": "CIRCOS DE NAVIDAD EN VALÈNCIA",
+   "cat": "CIRCO",
+   "ini": "2026-11-21",
+   "fin": "2027-01-24",
+   "slug": "circos-de-navidad-en-valencia-2026-2027"
+  },
+  {
+   "titulo": "Navidad en los Centros Culturales",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-12",
+   "fin": "2027-01-13",
+   "slug": "navidad-en-los-centros-culturales-26-27"
   }
  ]
 }
