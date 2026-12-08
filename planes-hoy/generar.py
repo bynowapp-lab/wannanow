@@ -292,6 +292,13 @@ def main():
             print('Fin de semana: hoy no toca (se renueva el lunes y se actualiza el jueves)')
     except Exception as ex:
         print('Aviso: no se pudo generar la página del fin de semana:', ex)
+    # /eventos-valencia/: bloque con los eventos de WannaNow de los próximos 7 días (cada día)
+    try:
+        sys.path.insert(0, AQUI)
+        import eventos_semana
+        eventos_semana.actualizar_pagina(RAIZ, hoy)
+    except Exception as ex:
+        print('Aviso: no se pudo actualizar /eventos-valencia/:', ex)
 
 
 # ─────────── FIN DE SEMANA (/que-hacer-fin-de-semana-valencia/) ───────────
