@@ -3,7 +3,7 @@ name: Planes en Valencia hoy
 # Regenera /planes-valencia-hoy/ y /en/things-to-do-valencia-today/ cada mañana con la agenda de la ciudad.
 on:
   schedule:
-    - cron: '30 4 * * *'   # 06:30 en verano / 05:30 en invierno (hora de Valencia)
+    - cron: '17 3 * * *'   # 05:17 en verano / 04:17 en invierno (hora de Valencia); minuto poco habitual para que GitHub no lo retrase
   workflow_dispatch:
 
 permissions:
