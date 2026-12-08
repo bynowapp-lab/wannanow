@@ -1,0 +1,27 @@
+name: Enlaces «Agenda de Valencia»
+
+# Cambia el texto de las tarjetas que enlazan a la comparativa de webs. Se lanza solo al subir el script.
+on:
+  push:
+    branches: [main]
+    paths: ['.github/scripts/agenda_enlaces.py']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cambiar textos
+        run: python3 .github/scripts/agenda_enlaces.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Enlaces: «Agenda de Valencia: webs comparadas» en todas las páginas"
+          git pull --rebase
+          git push
