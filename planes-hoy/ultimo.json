@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-07",
+ "leido": "2026-12-08",
  "eventos": [
   {
    "titulo": "Museo de Prehistoria de València - Actividades",
@@ -16,13 +16,6 @@
    "slug": "bioparc-valencia"
   },
   {
-   "titulo": "Escalante - Programación",
-   "cat": "TEATRO",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "teatre-escalante-programacio"
-  },
-  {
    "titulo": "Exposición permanente en La Alquería de Félix",
    "cat": "EXPOSICIONES",
    "ini": "2026-01-02",
@@ -35,6 +28,13 @@
    "ini": "2026-01-03",
    "fin": "2026-12-31",
    "slug": "ruta-dones-de-ciencia"
+  },
+  {
+   "titulo": "Escalante - Programación",
+   "cat": "TEATRO",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "teatre-escalante-programacio"
   },
   {
    "titulo": "Ciclo 'Els concerts de la Pèrgola'",
@@ -58,13 +58,6 @@
    "slug": "navidad-en-el-mercado-de-colon-26-27"
   },
   {
-   "titulo": "Navidad en los Centros Municipales de Juventud",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-01",
-   "fin": "2026-12-23",
-   "slug": "navidad-en-los-centros-municipales-de-juventud-2026"
-  },
-  {
    "titulo": "Navidad en los Museos Municipales",
    "cat": "MUSEOS MUNICIPALES",
    "ini": "2026-12-05",
@@ -77,6 +70,13 @@
    "ini": "2026-11-27",
    "fin": "2027-01-24",
    "slug": "feria-de-atracciones-de-navidad-26-27"
+  },
+  {
+   "titulo": "Navidad en los Centros Municipales de Juventud",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-01",
+   "fin": "2026-12-23",
+   "slug": "navidad-en-los-centros-municipales-de-juventud-2026"
   },
   {
    "titulo": "Museo de las Ciencias - Programación",
@@ -156,20 +156,6 @@
    "slug": "serialparc-2026"
   },
   {
-   "titulo": "CC Escorxador - Programación de otoño",
-   "cat": "ENCUENTROS",
-   "ini": "2026-12-01",
-   "fin": "2026-12-20",
-   "slug": "cc-escorxador-programacion-2025-26"
-  },
-  {
-   "titulo": "Museu de la Mar - Casa dels Bous: visitas guiadas gratuitas",
-   "cat": "MUSEOS MUNICIPALES",
-   "ini": "2026-12-05",
-   "fin": "2026-12-26",
-   "slug": "museu-de-la-mar-casa-dels-bous-visitas-guiadas-gratuitas"
-  },
-  {
    "titulo": "MERCADOS NAVIDEÑOS DE VALÈNCIA",
    "cat": "FERIAS",
    "ini": "2026-11-27",
@@ -184,6 +170,13 @@
    "slug": "la-navidad-llega-a-la-devesa-26-27"
   },
   {
+   "titulo": "CC Alqueria d'Albors - Programación de diciembre",
+   "cat": "CINE",
+   "ini": "2026-12-01",
+   "fin": "2026-12-31",
+   "slug": "cc-alqueria-albors"
+  },
+  {
    "titulo": "Actividades navideñas en Mercados Municipales",
    "cat": "NAVIDAD",
    "ini": "2027-12-05",
@@ -191,11 +184,18 @@
    "slug": "actividades-navidenas-en-mercados-municipales-26-27"
   },
   {
-   "titulo": "CC Alqueria d'Albors - Programación de diciembre",
-   "cat": "CINE",
+   "titulo": "CC Escorxador - Programación de otoño",
+   "cat": "ENCUENTROS",
    "ini": "2026-12-01",
-   "fin": "2026-12-31",
-   "slug": "cc-alqueria-albors"
+   "fin": "2026-12-20",
+   "slug": "cc-escorxador-programacion-2025-26"
+  },
+  {
+   "titulo": "Museu de la Mar - Casa dels Bous: visitas guiadas gratuitas",
+   "cat": "MUSEOS MUNICIPALES",
+   "ini": "2026-12-05",
+   "fin": "2026-12-26",
+   "slug": "museu-de-la-mar-casa-dels-bous-visitas-guiadas-gratuitas"
   },
   {
    "titulo": "Navidad en las pedanías",
@@ -261,6 +261,20 @@
    "slug": "cc-reina-121-programacion"
   },
   {
+   "titulo": "Belenes municipales",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-04",
+   "fin": "2027-01-06",
+   "slug": "belenes-municipales-26-27"
+  },
+  {
+   "titulo": "Barco de la Navidad en La Marina",
+   "cat": "NAVIDAD DESTACADA",
+   "ini": "2026-12-05",
+   "fin": "2027-01-04",
+   "slug": "barco-de-la-navidad-en-la-marina-26-27"
+  },
+  {
    "titulo": "Carrusel, pista de patinaje, noria y tren infantil",
    "cat": "NAVIDAD",
    "ini": "2026-11-27",
@@ -280,20 +294,6 @@
    "ini": "2026-12-12",
    "fin": "2027-01-04",
    "slug": "actividades-navidenas-gratuitas-de-turismo-26-27"
-  },
-  {
-   "titulo": "Barco de la Navidad en La Marina",
-   "cat": "NAVIDAD DESTACADA",
-   "ini": "2026-12-05",
-   "fin": "2027-01-04",
-   "slug": "barco-de-la-navidad-en-la-marina-26-27"
-  },
-  {
-   "titulo": "Belenes municipales",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-04",
-   "fin": "2027-01-06",
-   "slug": "belenes-municipales-26-27"
   },
   {
    "titulo": "Teatro Flumen - Programación",
