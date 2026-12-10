@@ -1,6 +1,76 @@
 {
- "leido": "2026-12-09",
+ "leido": "2026-12-10",
  "eventos": [
+  {
+   "titulo": "Museo de Prehistoria de València - Actividades",
+   "cat": "EXPOSICIONES",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "museu-de-prehistoria-de-valencia"
+  },
+  {
+   "titulo": "Bioparc - Agenda de actividades",
+   "cat": "OCIO ALTERNATIVO",
+   "ini": "2026-01-03",
+   "fin": "2026-12-31",
+   "slug": "bioparc-valencia"
+  },
+  {
+   "titulo": "Exposición permanente en La Alquería de Félix",
+   "cat": "EXPOSICIONES",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "exposicio-permanent-a-l-alqueria-de-felix"
+  },
+  {
+   "titulo": "Murales 'Dones de Ciència'",
+   "cat": "EXPOSICIONES",
+   "ini": "2026-01-03",
+   "fin": "2026-12-31",
+   "slug": "ruta-dones-de-ciencia"
+  },
+  {
+   "titulo": "Escalante - Programación",
+   "cat": "TEATRO",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "teatre-escalante-programacio"
+  },
+  {
+   "titulo": "Ciclo 'Els concerts de la Pèrgola'",
+   "cat": "MÚSICA",
+   "ini": "2026-11-14",
+   "fin": "2026-12-19",
+   "slug": "cicle-de-concerts-la-pergola-de-la-marina"
+  },
+  {
+   "titulo": "Exposición 'Jaume I, regnar el futur' - MuVIM",
+   "cat": "EXPOSICIONES",
+   "ini": "2026-11-12",
+   "fin": "2027-02-07",
+   "slug": "exposicion-jaume-i-regnar-el-futur-muvim"
+  },
+  {
+   "titulo": "Navidad en los Museos Municipales",
+   "cat": "MUSEOS MUNICIPALES",
+   "ini": "2026-12-05",
+   "fin": "2027-01-10",
+   "slug": "navidad-en-los-museos-municipales-26-27"
+  },
+  {
+   "titulo": "Feria de atracciones de Navidad",
+   "cat": "FERIAS",
+   "ini": "2026-11-27",
+   "fin": "2027-01-24",
+   "slug": "feria-de-atracciones-de-navidad-26-27"
+  },
+  {
+   "titulo": "Navidad en los Centros Municipales de Juventud",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-01",
+   "fin": "2026-12-23",
+   "slug": "navidad-en-los-centros-municipales-de-juventud-2026"
+  },
   {
    "titulo": "Museo de las Ciencias - Programación",
    "cat": "AGENDA INFANTIL",
@@ -72,6 +142,13 @@
    "slug": "alqueria-dels-moros-visitas-gratuitas"
   },
   {
+   "titulo": "SERIALPARC 2026",
+   "cat": "MÚSICA",
+   "ini": "2026-11-22",
+   "fin": "2026-12-20",
+   "slug": "serialparc-2026"
+  },
+  {
    "titulo": "CC Escorxador - Programación de otoño",
    "cat": "ENCUENTROS",
    "ini": "2026-12-01",
@@ -84,13 +161,6 @@
    "ini": "2026-12-05",
    "fin": "2026-12-26",
    "slug": "museu-de-la-mar-casa-dels-bous-visitas-guiadas-gratuitas"
-  },
-  {
-   "titulo": "SERIALPARC 2026",
-   "cat": "MÚSICA",
-   "ini": "2026-11-22",
-   "fin": "2026-12-20",
-   "slug": "serialparc-2026"
   },
   {
    "titulo": "MERCADOS NAVIDEÑOS DE VALÈNCIA",
@@ -107,18 +177,18 @@
    "slug": "la-navidad-llega-a-la-devesa-26-27"
   },
   {
-   "titulo": "CC Alqueria d'Albors - Programación de diciembre",
-   "cat": "CINE",
-   "ini": "2026-12-01",
-   "fin": "2026-12-31",
-   "slug": "cc-alqueria-albors"
-  },
-  {
    "titulo": "Actividades navideñas en Mercados Municipales",
    "cat": "NAVIDAD",
    "ini": "2027-12-05",
    "fin": "2027-12-05",
    "slug": "actividades-navidenas-en-mercados-municipales-26-27"
+  },
+  {
+   "titulo": "CC Alqueria d'Albors - Programación de diciembre",
+   "cat": "CINE",
+   "ini": "2026-12-01",
+   "fin": "2026-12-31",
+   "slug": "cc-alqueria-albors"
   },
   {
    "titulo": "Navidad en las pedanías",
@@ -133,83 +203,6 @@
    "ini": "2026-12-04",
    "fin": "2027-01-06",
    "slug": "la-musica-enciende-la-navidad-26-27"
-  },
-  {
-   "titulo": "Museo de Prehistoria de València - Actividades",
-   "cat": "EXPOSICIONES",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "museu-de-prehistoria-de-valencia"
-  },
-  {
-   "titulo": "Bioparc - Agenda de actividades",
-   "cat": "OCIO ALTERNATIVO",
-   "ini": "2026-01-03",
-   "fin": "2026-12-31",
-   "slug": "bioparc-valencia"
-  },
-  {
-   "titulo": "Escalante - Programación",
-   "cat": "TEATRO",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "teatre-escalante-programacio"
-  },
-  {
-   "titulo": "Exposición permanente en La Alquería de Félix",
-   "cat": "EXPOSICIONES",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "exposicio-permanent-a-l-alqueria-de-felix"
-  },
-  {
-   "titulo": "Murales 'Dones de Ciència'",
-   "cat": "EXPOSICIONES",
-   "ini": "2026-01-03",
-   "fin": "2026-12-31",
-   "slug": "ruta-dones-de-ciencia"
-  },
-  {
-   "titulo": "Ciclo 'Els concerts de la Pèrgola'",
-   "cat": "MÚSICA",
-   "ini": "2026-11-14",
-   "fin": "2026-12-19",
-   "slug": "cicle-de-concerts-la-pergola-de-la-marina"
-  },
-  {
-   "titulo": "Exposición 'Jaume I, regnar el futur' - MuVIM",
-   "cat": "EXPOSICIONES",
-   "ini": "2026-11-12",
-   "fin": "2027-02-07",
-   "slug": "exposicion-jaume-i-regnar-el-futur-muvim"
-  },
-  {
-   "titulo": "Navidad en el Mercado de Colón",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-09",
-   "fin": "2027-01-05",
-   "slug": "navidad-en-el-mercado-de-colon-26-27"
-  },
-  {
-   "titulo": "Navidad en los Centros Municipales de Juventud",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-01",
-   "fin": "2026-12-23",
-   "slug": "navidad-en-los-centros-municipales-de-juventud-2026"
-  },
-  {
-   "titulo": "Navidad en los Museos Municipales",
-   "cat": "MUSEOS MUNICIPALES",
-   "ini": "2026-12-05",
-   "fin": "2027-01-10",
-   "slug": "navidad-en-los-museos-municipales-26-27"
-  },
-  {
-   "titulo": "Feria de atracciones de Navidad",
-   "cat": "FERIAS",
-   "ini": "2026-11-27",
-   "fin": "2027-01-24",
-   "slug": "feria-de-atracciones-de-navidad-26-27"
   },
   {
    "titulo": "Fundación Cañada Blanch – Programación cultural",
@@ -268,6 +261,20 @@
    "slug": "cc-reina-121-programacion"
   },
   {
+   "titulo": "Belenes municipales",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-04",
+   "fin": "2027-01-06",
+   "slug": "belenes-municipales-26-27"
+  },
+  {
+   "titulo": "Barco de la Navidad en La Marina",
+   "cat": "NAVIDAD DESTACADA",
+   "ini": "2026-12-05",
+   "fin": "2027-01-04",
+   "slug": "barco-de-la-navidad-en-la-marina-26-27"
+  },
+  {
    "titulo": "Carrusel, pista de patinaje, noria y tren infantil",
    "cat": "NAVIDAD",
    "ini": "2026-11-27",
@@ -280,20 +287,6 @@
    "ini": "2026-12-13",
    "fin": "2026-12-30",
    "slug": "navidad-en-el-palau-de-la-m%C3%BAsica-2026"
-  },
-  {
-   "titulo": "Barco de la Navidad en La Marina",
-   "cat": "NAVIDAD DESTACADA",
-   "ini": "2026-12-05",
-   "fin": "2027-01-04",
-   "slug": "barco-de-la-navidad-en-la-marina-26-27"
-  },
-  {
-   "titulo": "Belenes municipales",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-04",
-   "fin": "2027-01-06",
-   "slug": "belenes-municipales-26-27"
   },
   {
    "titulo": "Teatro Flumen - Programación",
@@ -352,13 +345,6 @@
    "slug": "programacio-cultural-octubre-centre-de-cultura-contemporania"
   },
   {
-   "titulo": "XXIX Festival de Balls al Carrer",
-   "cat": "DANZA",
-   "ini": "2026-10-18",
-   "fin": "2027-04-25",
-   "slug": "xxix-festival-de-balls-al-carrer"
-  },
-  {
    "titulo": "Concerts de Tardor 2026",
    "cat": "MÚSICA",
    "ini": "2026-11-26",
@@ -366,18 +352,18 @@
    "slug": "concerts-de-tardor-2026"
   },
   {
+   "titulo": "XXIX Festival de Balls al Carrer",
+   "cat": "DANZA",
+   "ini": "2026-10-18",
+   "fin": "2027-04-25",
+   "slug": "xxix-festival-de-balls-al-carrer"
+  },
+  {
    "titulo": "Navidad en las Bibliotecas Municipales",
    "cat": "NAVIDAD",
    "ini": "2026-12-23",
    "fin": "2026-12-30",
    "slug": "navidad-en-las-bibliotecas-municipales-2026"
-  },
-  {
-   "titulo": "I JORNADA \"BARRIOS CON VIDA\" - BENICALAP",
-   "cat": "RUTAS CULTURALES",
-   "ini": "2026-12-13",
-   "fin": "2026-12-13",
-   "slug": "turismo-barrios-con-vida-benicalap"
   },
   {
    "titulo": "Sala de exposiciones 'Edificio del Reloj' - Programación",
@@ -506,6 +492,13 @@
    "slug": "nadal-diveractiu-2026-27"
   },
   {
+   "titulo": "Navidad en el Mercado de Colón",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-09",
+   "fin": "2027-01-05",
+   "slug": "navidad-en-el-mercado-de-colon-26-27"
+  },
+  {
    "titulo": "Carme Teatre - Programación",
    "cat": "TEATRO",
    "ini": "2026-01-02",
@@ -625,18 +618,18 @@
    "slug": "navidad-en-los-centros-culturales-26-27"
   },
   {
-   "titulo": "Actividades navideñas gratuitas de Turismo",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-12",
-   "fin": "2027-01-04",
-   "slug": "actividades-navidenas-gratuitas-de-turismo-26-27"
-  },
-  {
    "titulo": "CC Aben Al-Abbar: programación semanal",
    "cat": "CINE",
    "ini": "2026-12-07",
    "fin": "2026-12-13",
    "slug": "cc-aben-al-abbar-programacion"
+  },
+  {
+   "titulo": "Actividades navideñas gratuitas de Turismo",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-12",
+   "fin": "2027-01-04",
+   "slug": "actividades-navidenas-gratuitas-de-turismo-26-27"
   }
  ]
 }
