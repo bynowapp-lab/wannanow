@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-11",
+ "leido": "2026-12-12",
  "eventos": [
   {
    "titulo": "Museo de Prehistoria de València - Actividades",
@@ -16,13 +16,6 @@
    "slug": "bioparc-valencia"
   },
   {
-   "titulo": "Escalante - Programación",
-   "cat": "TEATRO",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "teatre-escalante-programacio"
-  },
-  {
    "titulo": "Exposición permanente en La Alquería de Félix",
    "cat": "EXPOSICIONES",
    "ini": "2026-01-02",
@@ -35,6 +28,13 @@
    "ini": "2026-01-03",
    "fin": "2026-12-31",
    "slug": "ruta-dones-de-ciencia"
+  },
+  {
+   "titulo": "Escalante - Programación",
+   "cat": "TEATRO",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "teatre-escalante-programacio"
   },
   {
    "titulo": "Ciclo 'Els concerts de la Pèrgola'",
@@ -51,13 +51,6 @@
    "slug": "exposicion-jaume-i-regnar-el-futur-muvim"
   },
   {
-   "titulo": "Navidad en los Centros Municipales de Juventud",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-01",
-   "fin": "2026-12-23",
-   "slug": "navidad-en-los-centros-municipales-de-juventud-2026"
-  },
-  {
    "titulo": "Navidad en los Museos Municipales",
    "cat": "MUSEOS MUNICIPALES",
    "ini": "2026-12-05",
@@ -70,6 +63,13 @@
    "ini": "2026-11-27",
    "fin": "2027-01-24",
    "slug": "feria-de-atracciones-de-navidad-26-27"
+  },
+  {
+   "titulo": "Navidad en los Centros Municipales de Juventud",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-01",
+   "fin": "2026-12-23",
+   "slug": "navidad-en-los-centros-municipales-de-juventud-2026"
   },
   {
    "titulo": "Museo de las Ciencias - Programación",
@@ -240,6 +240,13 @@
    "slug": "cc-reina-121-programacion"
   },
   {
+   "titulo": "Barco de la Navidad en La Marina",
+   "cat": "NAVIDAD DESTACADA",
+   "ini": "2026-12-05",
+   "fin": "2027-01-04",
+   "slug": "barco-de-la-navidad-en-la-marina-26-27"
+  },
+  {
    "titulo": "Carrusel, pista de patinaje, noria y tren infantil",
    "cat": "NAVIDAD",
    "ini": "2026-11-27",
@@ -252,13 +259,6 @@
    "ini": "2026-12-13",
    "fin": "2026-12-30",
    "slug": "navidad-en-el-palau-de-la-m%C3%BAsica-2026"
-  },
-  {
-   "titulo": "Barco de la Navidad en La Marina",
-   "cat": "NAVIDAD DESTACADA",
-   "ini": "2026-12-05",
-   "fin": "2027-01-04",
-   "slug": "barco-de-la-navidad-en-la-marina-26-27"
   },
   {
    "titulo": "Teatro Flumen - Programación",
@@ -317,18 +317,18 @@
    "slug": "programacio-cultural-octubre-centre-de-cultura-contemporania"
   },
   {
-   "titulo": "Navidad en las Bibliotecas Municipales",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-23",
-   "fin": "2026-12-30",
-   "slug": "navidad-en-las-bibliotecas-municipales-2026"
-  },
-  {
    "titulo": "XXIX Festival de Balls al Carrer",
    "cat": "DANZA",
    "ini": "2026-10-18",
    "fin": "2027-04-25",
    "slug": "xxix-festival-de-balls-al-carrer"
+  },
+  {
+   "titulo": "Navidad en las Bibliotecas Municipales",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-23",
+   "fin": "2026-12-30",
+   "slug": "navidad-en-las-bibliotecas-municipales-2026"
   },
   {
    "titulo": "Navidad en los Centros Culturales",
