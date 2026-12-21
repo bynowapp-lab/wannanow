@@ -189,7 +189,7 @@ def _tarjeta(e, en_cartel=False, dom_year=None):
     # Cada tarjeta lleva a la tienda de apps (Android por defecto; iPhone y ordenador se ajustan con JS)
     titulo = f'<a class="fw-app" href="{H.escape(PLAY_STORE)}" target="_blank" rel="noopener">{t}</a>'
     img = (e.get('imagen_url') or '').strip()
-    foto = (f'<img src="{H.escape(img)}" alt="" width="320" height="200" loading="lazy" decoding="async">'
+    foto = (f'<img src="{H.escape(img)}" alt="{t}" width="320" height="200" loading="lazy" decoding="async">'
             if img.startswith('http') else '')
     lugar, precio = _lugar(e.get('ubicacion')), _precio(e)
     fondo, tinta = COLOR_CAT.get(e['_cat'], ('#FBF6FF', '#0A0A0A'))

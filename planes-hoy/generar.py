@@ -394,7 +394,7 @@ def generar_finde(evs, hoy, leido, textos, eventos_wn=None):
     larga = f'{DIAS[hoy.weekday()]} {hoy.day} de {MESES[hoy.month - 1]}'
     rep = {
         '{{TITLE}}': f'Qué hacer este fin de semana en Valencia ({corto}) | WannaNow',
-        '{{DESC}}': f'{total} planes para este fin de semana en Valencia, {largo}: conciertos, teatro, tardeo, mercadillos, exposiciones y planes en familia. Filtra por día, hora y categoría.',
+        '{{DESC}}': f'{total} planes para este fin de semana en Valencia ({corto}): conciertos, teatro, tardeo, mercadillos y planes con niños. Filtra por día, hora y categoría.',
         '{{LABEL}}': f'Fin de semana · {corto}',
         '{{LEAD}}': (f'Todos los planes de WannaNow para el fin de semana en València, {largo}: <strong>{total} planes</strong> entre conciertos, teatro, tardeo, mercadillos, exposiciones y planes en familia. '
                      'Filtra por día, por la hora a la que empiezan y por categoría. La lista se renueva cada lunes y se actualiza los jueves; en la app WannaNow lo ves <strong>en tiempo real</strong>.'),
