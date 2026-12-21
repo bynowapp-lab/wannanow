@@ -366,18 +366,18 @@
    "slug": "museu-de-la-mar-casa-dels-bous-visitas-guiadas-gratuitas"
   },
   {
-   "titulo": "Navidad en los Museos Municipales",
-   "cat": "MUSEOS MUNICIPALES",
-   "ini": "2026-12-05",
-   "fin": "2027-01-10",
-   "slug": "navidad-en-los-museos-municipales-26-27"
-  },
-  {
    "titulo": "Barco de la Navidad en La Marina",
    "cat": "NAVIDAD DESTACADA",
    "ini": "2026-12-05",
    "fin": "2027-01-04",
    "slug": "barco-de-la-navidad-en-la-marina-26-27"
+  },
+  {
+   "titulo": "Navidad en los Museos Municipales",
+   "cat": "MUSEOS MUNICIPALES",
+   "ini": "2026-12-05",
+   "fin": "2027-01-10",
+   "slug": "navidad-en-los-museos-municipales-26-27"
   },
   {
    "titulo": "Carme Teatre - Programación",
