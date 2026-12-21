@@ -1,13 +1,14 @@
 name: Planes en Valencia hoy
 
-# Regenera /planes-valencia-hoy/ y /en/things-to-do-valencia-today/ cada mañana con la agenda de la ciudad.
+# Regenera cada mañana /planes-valencia-hoy/, /planes-gratis-valencia/, /eventos-valencia/, /en/things-to-do-valencia-today/
+# y (lunes y jueves) /que-hacer-fin-de-semana-valencia/, y avisa a IndexNow.
 on:
   schedule:
     - cron: '17 3 * * *'   # 05:17 en verano / 04:17 en invierno (hora de Valencia); minuto poco habitual para que GitHub no lo retrase
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['planes-hoy/eventos_semana.py']
+    paths: ['planes-hoy/eventos_semana.py', 'planes-hoy/hoy_wannanow.py', 'planes-hoy/gratis_wannanow.py']
 
 permissions:
   contents: write
@@ -25,13 +26,24 @@ jobs:
           FINDE_FORZAR: ${{ github.event_name == 'workflow_dispatch' }}
         run: python planes-hoy/generar.py
       - name: Guardar cambios
+        id: guardar
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add planes-valencia-hoy/index.html en/things-to-do-valencia-today/index.html que-hacer-fin-de-semana-valencia/index.html eventos-valencia/index.html planes-hoy/ultimo.json sitemap.xml
+          git add planes-valencia-hoy/index.html en/things-to-do-valencia-today/index.html que-hacer-fin-de-semana-valencia/index.html eventos-valencia/index.html planes-gratis-valencia/index.html planes-hoy/ultimo.json sitemap.xml
           if git diff --staged --quiet; then
             echo "Sin cambios"
           else
             git commit -m "Planes en Valencia hoy: $(TZ=Europe/Madrid date +%F)"
             git push
+            echo "publicado=1" >> "$GITHUB_OUTPUT"
           fi
+      # Avisa a Bing (y a los buscadores que usan IndexNow) de que las páginas diarias han cambiado.
+      # Espera a que GitHub Pages publique la nueva versión. Si falla, no detiene nada.
+      - name: Avisar a IndexNow
+        if: steps.guardar.outputs.publicado == '1'
+        run: |
+          sleep 90
+          curl -s -o /dev/null -w "IndexNow: HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            -d '{"host":"wannanow.app","key":"0b26555d602ce0f75ce4320f2487ba76","keyLocation":"https://wannanow.app/0b26555d602ce0f75ce4320f2487ba76.txt","urlList":["https://wannanow.app/planes-valencia-hoy/","https://wannanow.app/planes-gratis-valencia/","https://wannanow.app/eventos-valencia/","https://wannanow.app/que-hacer-fin-de-semana-valencia/","https://wannanow.app/en/things-to-do-valencia-today/"]}' || true
