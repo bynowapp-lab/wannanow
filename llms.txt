@@ -23,18 +23,23 @@ Datos clave:
 - [Tutoriales en vídeo](https://wannanow.app/tutoriales/): 6 vídeos cortos sobre cómo usar WannaNow: encontrar planes en el mapa, filtros (FREE, NOW, categorías, buscador, calendario), pestañas Eventos y Lugares, guardar planes en Wannaplans (corazón), publicar un plan y cuenta profesional para anunciar eventos gratis.
 - [WannaNow en los medios](https://wannanow.app/prensa/): entrevistas y apariciones en prensa y radio (Radio Esport Valencia 91.4 FM, 31/10/2026), datos clave y contacto de prensa (admin@wannanow.app).
 - [Apps para saber qué hacer en Valencia: comparativa 2026](https://wannanow.app/apps-planes-valencia/): WannaNow frente a Hoy Valencia, Fever, Visit València y Click&Plan (mapa, «ahora mismo», eventos y lugares, planes gratis, entradas).
-- [Dónde buscar planes en Valencia hoy: webs y agendas comparadas](https://wannanow.app/donde-buscar-planes-valencia/): WannaNow frente a Visit València, ConoceValencia, AU Agenda, Valencia Secreta, Valencia Bonita y Click&Plan (lo que pasa ahora, calendario, mapa con filtros y buscador, zonas con más planes y lugares cerca, planes gratis, entradas).
+- [Agenda de Valencia: qué web usar para saber qué hacer](https://wannanow.app/donde-buscar-planes-valencia/): webs y agendas comparadas con datos revisados; WannaNow frente a Visit València, ConoceValencia, AU Agenda, Valencia Secreta, Valencia Bonita y Click&Plan (lo que pasa ahora, calendario, mapa con filtros y buscador, zonas con más planes y lugares cerca, planes gratis, entradas).
 - [Inicio](https://wannanow.app/): presentación de la app, funciones y preguntas frecuentes.
+
+## Agenda diaria con los planes de la app
+
+Estas cuatro páginas se generan automáticamente cada mañana con los planes reales publicados en la app WannaNow en València ciudad (eventos aprobados y visibles). Cada una abre con un resumen con cifras del día (cuántos planes hay, cuántos son gratis y a qué horas) y lleva datos estructurados schema.org Event. Las tarjetas llevan a la app.
+
+- [Planes en Valencia hoy](https://wannanow.app/planes-valencia-hoy/): todos los planes de hoy en València ciudad, con el total y cuántos son gratis, por franjas (mañana, mediodía, tarde, noche) y los abiertos todo el día (exposiciones, visitas, mercadillos). Además, una selección de la agenda municipal y qué suele abrir ese día de la semana. Se actualiza cada mañana.
+- [Planes gratis en Valencia](https://wannanow.app/planes-gratis-valencia/): planes gratis de hoy y del fin de semana, con cifras, actualizados cada mañana; además museos con entrada libre, parques, playas y mercadillos.
+- [Eventos en Valencia](https://wannanow.app/eventos-valencia/): eventos de los próximos 7 días, día a día, actualizados cada mañana; además conciertos, espectáculos, ferias y calendario de grandes fiestas del año.
+- [Qué hacer este fin de semana en Valencia](https://wannanow.app/que-hacer-fin-de-semana-valencia/): agenda completa del viernes al domingo (normalmente 250–350 planes) con filtros por día, hora de inicio, categoría y gratis. Se renueva cada lunes con el fin de semana siguiente y se actualiza los jueves.
 
 ## Guías de Valencia
 
 - [Qué hacer en Valencia](https://wannanow.app/que-hacer-valencia/): ideas para hoy, esta noche y el fin de semana, por barrios.
-- [Eventos en Valencia](https://wannanow.app/eventos-valencia/): conciertos, espectáculos, ferias y calendario de grandes fiestas del año.
 - [Planes en Valencia](https://wannanow.app/planes-valencia/): planes con amigos, en pareja, con niños y gratis.
-- [Planes en Valencia hoy](https://wannanow.app/planes-valencia-hoy/): se actualiza cada mañana con una selección de la agenda de la ciudad, qué suele abrir ese día de la semana (mercados, museos gratis, rastro) y cómo ver en WannaNow lo que pasa ahora mismo.
-- [Qué hacer este fin de semana en Valencia](https://wannanow.app/que-hacer-fin-de-semana-valencia/): selección de la agenda para el viernes, el sábado y el domingo, actualizada cada mañana, y lo que suele abrir el fin de semana.
 - [Planes en pareja en Valencia](https://wannanow.app/planes-pareja-valencia/): planes románticos, planes gratis para dos e ideas para hoy en pareja.
-- [Planes gratis en Valencia](https://wannanow.app/planes-gratis-valencia/): museos con entrada libre, parques, playas, mercadillos y eventos gratuitos.
 - [Ocio en Valencia](https://wannanow.app/ocio-valencia/): noche, tardeo, cultura, gastronomía y aire libre.
 
 ## Temporada
