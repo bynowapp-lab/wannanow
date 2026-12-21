@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-20",
+ "leido": "2026-12-21",
  "eventos": [
   {
    "titulo": "Museo de Prehistoria de València - Actividades",
@@ -49,13 +49,6 @@
    "ini": "2026-12-01",
    "fin": "2026-12-23",
    "slug": "navidad-en-los-centros-municipales-de-juventud-2026"
-  },
-  {
-   "titulo": "La Navidad llega a la Devesa",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-24",
-   "fin": "2027-01-05",
-   "slug": "la-navidad-llega-a-la-devesa-26-27"
   },
   {
    "titulo": "Exposición “Genaro Lahuerta. Vanguardia y Modernidad”",
@@ -135,20 +128,6 @@
    "slug": "alqueria-dels-moros-visitas-gratuitas"
   },
   {
-   "titulo": "SERIALPARC 2026",
-   "cat": "MÚSICA",
-   "ini": "2026-11-22",
-   "fin": "2026-12-20",
-   "slug": "serialparc-2026"
-  },
-  {
-   "titulo": "CC Escorxador - Programación de otoño",
-   "cat": "ENCUENTROS",
-   "ini": "2026-12-01",
-   "fin": "2026-12-20",
-   "slug": "cc-escorxador-programacion-2025-26"
-  },
-  {
    "titulo": "Expojove",
    "cat": "NAVIDAD",
    "ini": "2026-12-26",
@@ -182,6 +161,34 @@
    "ini": "2026-12-09",
    "fin": "2027-02-28",
    "slug": "exposicion-almela-i-vives"
+  },
+  {
+   "titulo": "Actividades navideñas gratuitas de Turismo",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-12",
+   "fin": "2027-01-04",
+   "slug": "actividades-navidenas-gratuitas-de-turismo-26-27"
+  },
+  {
+   "titulo": "Nadal DiverActiu 2026",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-28",
+   "fin": "2027-01-04",
+   "slug": "nadal-diveractiu-2026-27"
+  },
+  {
+   "titulo": "Programación infantil y juvenil en Navidad",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-18",
+   "fin": "2027-01-02",
+   "slug": "programaci%C3%B3n-infantil-y-juvenil-en-navidad-26-27"
+  },
+  {
+   "titulo": "Belenes municipales",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-04",
+   "fin": "2027-01-06",
+   "slug": "belenes-municipales-26-27"
   },
   {
    "titulo": "Fundación Cañada Blanch – Programación cultural",
@@ -245,6 +252,34 @@
    "ini": "2026-12-14",
    "fin": "2027-02-14",
    "slug": "exposicion-la-armonia-de-la-materia"
+  },
+  {
+   "titulo": "Feria de atracciones de Navidad",
+   "cat": "FERIAS",
+   "ini": "2026-11-27",
+   "fin": "2027-01-24",
+   "slug": "feria-de-atracciones-de-navidad-26-27"
+  },
+  {
+   "titulo": "La Navidad llega a la Devesa",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-24",
+   "fin": "2027-01-05",
+   "slug": "la-navidad-llega-a-la-devesa-26-27"
+  },
+  {
+   "titulo": "MERCADOS NAVIDEÑOS DE VALÈNCIA",
+   "cat": "FERIAS",
+   "ini": "2026-11-27",
+   "fin": "2027-01-06",
+   "slug": "mercados-navidenos-de-valencia-26-27"
+  },
+  {
+   "titulo": "La carta a los Reyes Magos",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-03",
+   "fin": "2027-01-06",
+   "slug": "la-carta-a-los-reyes-magos-26-27"
   },
   {
    "titulo": "Teatro Flumen - Programación",
@@ -324,18 +359,11 @@
    "slug": "la-musica-enciende-la-navidad-26-27"
   },
   {
-   "titulo": "Actividades navideñas gratuitas de Turismo",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-12",
-   "fin": "2027-01-04",
-   "slug": "actividades-navidenas-gratuitas-de-turismo-26-27"
-  },
-  {
-   "titulo": "Navidad en las pedanías",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-19",
-   "fin": "2027-01-06",
-   "slug": "navidad-en-las-pedanias-26-27"
+   "titulo": "Museu de la Mar - Casa dels Bous: visitas guiadas gratuitas",
+   "cat": "MUSEOS MUNICIPALES",
+   "ini": "2026-12-05",
+   "fin": "2027-01-30",
+   "slug": "museu-de-la-mar-casa-dels-bous-visitas-guiadas-gratuitas"
   },
   {
    "titulo": "Navidad en los Museos Municipales",
@@ -345,25 +373,11 @@
    "slug": "navidad-en-los-museos-municipales-26-27"
   },
   {
-   "titulo": "Feria de atracciones de Navidad",
-   "cat": "FERIAS",
-   "ini": "2026-11-27",
-   "fin": "2027-01-24",
-   "slug": "feria-de-atracciones-de-navidad-26-27"
-  },
-  {
-   "titulo": "Nadal DiverActiu 2026",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-28",
-   "fin": "2027-01-04",
-   "slug": "nadal-diveractiu-2026-27"
-  },
-  {
-   "titulo": "Museu de la Mar - Casa dels Bous: visitas guiadas gratuitas",
-   "cat": "MUSEOS MUNICIPALES",
+   "titulo": "Barco de la Navidad en La Marina",
+   "cat": "NAVIDAD DESTACADA",
    "ini": "2026-12-05",
-   "fin": "2027-01-30",
-   "slug": "museu-de-la-mar-casa-dels-bous-visitas-guiadas-gratuitas"
+   "fin": "2027-01-04",
+   "slug": "barco-de-la-navidad-en-la-marina-26-27"
   },
   {
    "titulo": "Carme Teatre - Programación",
@@ -457,13 +471,6 @@
    "slug": "oficina-de-l-energia-actividades-gratuitas"
   },
   {
-   "titulo": "CC Aben Al-Abbar: programación semanal",
-   "cat": "CINE",
-   "ini": "2026-12-14",
-   "fin": "2026-12-20",
-   "slug": "cc-aben-al-abbar-programacion"
-  },
-  {
    "titulo": "Exposición 'La València de Blasco Ibáñez'",
    "cat": "EXPOSICIONES",
    "ini": "2026-02-12",
@@ -471,32 +478,18 @@
    "slug": "exposicion-la-valencia-de-blasco-ibanez"
   },
   {
-   "titulo": "Belenes municipales",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-04",
-   "fin": "2027-01-06",
-   "slug": "belenes-municipales-26-27"
-  },
-  {
-   "titulo": "Barco de la Navidad en La Marina",
-   "cat": "NAVIDAD DESTACADA",
-   "ini": "2026-12-05",
-   "fin": "2027-01-04",
-   "slug": "barco-de-la-navidad-en-la-marina-26-27"
-  },
-  {
-   "titulo": "Programación infantil y juvenil en Navidad",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-18",
-   "fin": "2027-01-02",
-   "slug": "programaci%C3%B3n-infantil-y-juvenil-en-navidad-26-27"
-  },
-  {
    "titulo": "Carrusel, pista de patinaje, noria y tren infantil",
    "cat": "NAVIDAD",
    "ini": "2026-11-27",
    "fin": "2027-01-06",
    "slug": "carrusel-pista-de-patinatge-i-tren-de-nadal-26-27"
+  },
+  {
+   "titulo": "Navidad en las pedanías",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-19",
+   "fin": "2027-01-06",
+   "slug": "navidad-en-las-pedanias-26-27"
   },
   {
    "titulo": "Sala de exposiciones 'Edificio del Reloj' - Programación",
@@ -604,13 +597,6 @@
    "slug": "conciertos-de-navidad-26-27"
   },
   {
-   "titulo": "La carta a los Reyes Magos",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-03",
-   "fin": "2027-01-06",
-   "slug": "la-carta-a-los-reyes-magos-26-27"
-  },
-  {
    "titulo": "Navidad en el Mercado de Colón",
    "cat": "NAVIDAD",
    "ini": "2026-12-09",
@@ -632,18 +618,18 @@
    "slug": "navidad-en-las-bibliotecas-municipales-2026"
   },
   {
-   "titulo": "MERCADOS NAVIDEÑOS DE VALÈNCIA",
-   "cat": "FERIAS",
-   "ini": "2026-11-27",
-   "fin": "2027-01-06",
-   "slug": "mercados-navidenos-de-valencia-26-27"
-  },
-  {
    "titulo": "CC Reina 121 - Programación de septiembre a diciembre",
    "cat": "ENCUENTROS",
    "ini": "2026-12-01",
    "fin": "2027-03-31",
    "slug": "cc-reina-121-programacion"
+  },
+  {
+   "titulo": "CC Aben Al-Abbar: programación semanal",
+   "cat": "CINE",
+   "ini": "2026-12-21",
+   "fin": "2026-12-27",
+   "slug": "cc-aben-al-abbar-programacion"
   }
  ]
 }
