@@ -85,7 +85,7 @@
           "name": "¿Qué hacer hoy en Valencia?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depende del día y de la hora: mercados y museos por la mañana, exposiciones, talleres y tardeo por la tarde, y conciertos, teatro o ambiente en Ruzafa y el Carmen por la noche. En esta página tienes una selección de la agenda de la ciudad actualizada cada día, y en la app WannaNow ves en un mapa y en tiempo real todo lo que está pasando cerca de ti."
+            "text": "{{FAQ_HOY_JSON}}"
           }
         },
         {
@@ -247,7 +247,7 @@
                 <p class="label">{{LABEL}}</p>
                 <h1>Planes para hacer <em>hoy</em> en Valencia</h1>
                 <p class="l-crumbs" style="margin:-8px 0 14px">Actualizado: {{FECHA_ACT}}</p>
-                <p class="l-lead">Qué hacer hoy en Valencia: una selección de lo que hay en la ciudad estos días, lo que suele abrir un <strong>{{DIA}}</strong> y cómo encontrar <strong>lo que está pasando ahora mismo</strong> cerca de ti. Esta página se actualiza cada mañana; en la app WannaNow lo ves <strong>en tiempo real</strong>.</p>
+                <p class="l-lead">{{LEAD}}</p>
                 <div class="l-cta-row">
                     <a href="https://apps.apple.com/es/app/wannanow/id6813067513" class="btn-appstore" target="_blank" rel="noopener noreferrer"><img src="/img/app-store-es.svg" alt="Consíguelo en el App Store" width="180" height="60" loading="lazy"></a>
                     <a href="https://play.google.com/store/apps/details?id=app.wannanow&amp;referrer=utm_source%3Dwannanow.app%26utm_medium%3Dweb" class="btn-play" target="_blank" rel="noopener noreferrer"><img src="/img/google-play-es.svg" alt="Descargar en Google Play" width="203" height="60" loading="lazy"></a>
@@ -259,6 +259,8 @@
                 </figure>
         </div>
     </header>
+
+    {{HOY_WN}}
 
     <section class="l-sec">
         <div class="container">
@@ -279,7 +281,7 @@
                 .l-dia li{margin-bottom:8px}
             </style>
             <p class="label">{{FECHA_CORTA}}</p>
-            <h2>Estos días <em>en Valencia</em></h2>
+            <h2>Y en la agenda <em>de la ciudad</em></h2>
             <div class="l-prose reveal"><p>Algunas propuestas de la agenda de la ciudad que están en marcha hoy, {{FECHA_LARGA}}. Revisa horarios y días concretos en el enlace de cada una antes de ir.</p></div>
             <div class="l-hoy">
 {{EVENTOS}}
@@ -372,7 +374,7 @@
             <div class="faq-list" style="margin-top:36px">
                 <details class="faq-item reveal" open>
                     <summary><h3>¿Qué hacer hoy en Valencia?</h3></summary>
-                    <p>Depende del día y de la hora: mercados y museos por la mañana, exposiciones, talleres y tardeo por la tarde, y conciertos, teatro o ambiente en Ruzafa y el Carmen por la noche. En esta página tienes una selección de la agenda de la ciudad actualizada cada día, y en la app WannaNow ves en un mapa y en tiempo real todo lo que está pasando cerca de ti.</p>
+                    <p>{{FAQ_HOY}}</p>
                 </details>
                 <details class="faq-item reveal">
                     <summary><h3>¿Qué planes gratis hay hoy en Valencia?</h3></summary>

@@ -253,7 +253,19 @@ def main():
     larga = f'{dia} {hoy.day} de {MESES[hoy.month - 1]}'
     bloque = '                    <ul>\n' + '\n'.join(f'                        <li>{x}</li>' for x in BLOQUES[hoy.weekday()]) + '\n                    </ul>'
     tpl = open(os.path.join(AQUI, 'plantilla.html'), encoding='utf-8').read()
+    # Planes reales de WannaNow para hoy (cifras citables + franjas). Si falla, la página sigue como antes.
+    hoy_wn = {}
+    try:
+        sys.path.insert(0, AQUI)
+        import hoy_wannanow
+        hoy_wn = hoy_wannanow.actualizar(hoy)
+    except Exception as ex:
+        print('Aviso: no se pudieron leer los planes de WannaNow para hoy:', ex)
     rep = {
+        '{{LEAD}}': 'Qué hacer hoy en Valencia: una selección de lo que hay en la ciudad estos días, lo que suele abrir un <strong>{{DIA}}</strong> y cómo encontrar <strong>lo que está pasando ahora mismo</strong> cerca de ti. Esta página se actualiza cada mañana; en la app WannaNow lo ves <strong>en tiempo real</strong>.',
+        '{{HOY_WN}}': '',
+        '{{FAQ_HOY_JSON}}': 'Depende del día y de la hora: mercados y museos por la mañana, exposiciones, talleres y tardeo por la tarde, y conciertos, teatro o ambiente en Ruzafa y el Carmen por la noche. En esta página tienes una selección de la agenda de la ciudad actualizada cada día, y en la app WannaNow ves en un mapa y en tiempo real todo lo que está pasando cerca de ti.',
+        '{{FAQ_HOY}}': 'Depende del día y de la hora: mercados y museos por la mañana, exposiciones, talleres y tardeo por la tarde, y conciertos, teatro o ambiente en Ruzafa y el Carmen por la noche. En esta página tienes una selección de la agenda de la ciudad actualizada cada día, y en la app WannaNow ves en un mapa y en tiempo real todo lo que está pasando cerca de ti.',
         '{{TITLE}}': 'Planes para hacer hoy en Valencia: agenda del día | WannaNow',
         '{{DESC}}': 'Qué hacer hoy en Valencia: planes de la agenda de la ciudad, museos gratis, ideas en pareja o para esta noche y lo que pasa ahora en WannaNow. Se actualiza cada mañana.',
         '{{LABEL}}': f'Hoy · {larga}',
@@ -266,6 +278,7 @@ def main():
         '{{EVENTOS}}': '\n'.join([tarjeta_destacado(d, hoy) for d in destacados] + [tarjeta(e, hoy, textos) for e in elegidos]) + schema_destacados(destacados) or '                <article><p>Hoy no hay actividades destacadas en la agenda municipal. Mira lo que está pasando ahora en la app.</p></article>',
         '{{BLOQUE_DIA}}': bloque,
     }
+    rep.update(hoy_wn)
     for k, v in rep.items():
         tpl = tpl.replace(k, v)
     os.makedirs(os.path.join(RAIZ, 'planes-valencia-hoy'), exist_ok=True)
@@ -299,6 +312,12 @@ def main():
         eventos_semana.actualizar_pagina(RAIZ, hoy)
     except Exception as ex:
         print('Aviso: no se pudo actualizar /eventos-valencia/:', ex)
+    # /planes-gratis-valencia/: planes gratis de WannaNow para hoy y el fin de semana (cada día)
+    try:
+        import gratis_wannanow
+        gratis_wannanow.actualizar_pagina(RAIZ, hoy)
+    except Exception as ex:
+        print('Aviso: no se pudo actualizar /planes-gratis-valencia/:', ex)
 
 
 # ─────────── FIN DE SEMANA (/que-hacer-fin-de-semana-valencia/) ───────────
