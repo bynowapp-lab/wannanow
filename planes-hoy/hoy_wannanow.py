@@ -100,14 +100,16 @@ def cifras(d, con_hora, cartel):
 def frases(c, anio):
     """Textos con cifras para la cabecera, la meta descripción y la FAQ."""
     f = c['fecha']
+    partes = [f'{n} {t}' for n, t in ((c['manana'], 'por la mañana'), (c['mediodia'], 'a mediodía'),
+                                       (c['tarde'], 'por la tarde'), (c['noche'], 'por la noche')) if n]
+    detalle = f' ({", ".join(partes[:-1]) + " y " + partes[-1] if len(partes) > 1 else partes[0]})' if partes else ''
     resumen = (f'Hoy, {f} de {anio}, hay <strong>{c["total"]} planes en València</strong> publicados en WannaNow, '
-               f'y <strong>{c["gratis"]} son gratis</strong>. {c["con_hora"]} empiezan hoy a una hora concreta '
-               f'({c["manana"]} por la mañana, {c["mediodia"]} a mediodía, {c["tarde"]} por la tarde y {c["noche"]} por la noche) '
+               f'y <strong>{c["gratis"]} son gratis</strong>. {c["con_hora"]} empiezan hoy a una hora concreta{detalle} '
                f'y {c["cartel"]} exposiciones, visitas y mercadillos están abiertos durante el día.')
     desc = (f'Hoy, {f}, hay {c["total"]} planes en Valencia y {c["gratis"]} son gratis: conciertos, teatro, '
             f'tardeo, mercadillos y exposiciones, por horas. Se actualiza cada mañana.')
     faq = (f'Hoy, {f}, hay {c["total"]} planes en València ciudad en WannaNow, {c["gratis"]} de ellos gratis: '
-           f'{c["tarde"]} empiezan por la tarde, {c["noche"]} por la noche y {c["cartel"]} exposiciones, visitas y '
+           f'{c["con_hora"]} empiezan hoy a una hora concreta y {c["cartel"]} exposiciones, visitas y '
            f'mercadillos están abiertos durante el día. En esta página los tienes ordenados por franjas, y en la app '
            f'WannaNow los ves en un mapa y en tiempo real, con el filtro NOW para lo que está pasando ahora mismo.')
     return resumen, desc, faq
