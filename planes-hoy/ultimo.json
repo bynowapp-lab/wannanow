@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-21",
+ "leido": "2026-12-22",
  "eventos": [
   {
    "titulo": "Museo de Prehistoria de València - Actividades",
@@ -58,137 +58,11 @@
    "slug": "exposicion-genaro-lahuerta"
   },
   {
-   "titulo": "Museo de las Ciencias - Programación",
-   "cat": "AGENDA INFANTIL",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "programacio-cultural-museu-de-les-ciencies"
-  },
-  {
-   "titulo": "Loco Club – Programación",
-   "cat": "MÚSICA",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "loco-club-programaci%C3%B3"
-  },
-  {
-   "titulo": "Centre del Carme - Programación cultural",
-   "cat": "CINE",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "programacio-cultural-centre-del-carme"
-  },
-  {
-   "titulo": "Catedral de València",
-   "cat": "VISITAS GUIADAS",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "catedral-de-valencia"
-  },
-  {
-   "titulo": "IVAC Filmoteca - Programación",
-   "cat": "CINE",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "ivac-filmoteca-programacio"
-  },
-  {
-   "titulo": "CaixaForum València - Programación cultural",
-   "cat": "CONFERENCIAS",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "programacio-cultural-caixaforum-valencia"
-  },
-  {
-   "titulo": "RUTAS DE LOS ÁRBOLES MONUMENTALES DE VALÈNCIA",
-   "cat": "RUTAS CULTURALES",
-   "ini": "2026-01-03",
-   "fin": "2026-12-31",
-   "slug": "ruta-dels-arbres-monumentals-de-valencia"
-  },
-  {
-   "titulo": "La Mutant - Programación",
-   "cat": "TEATRO",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "la-mutant-espai-d-arts-vives"
-  },
-  {
-   "titulo": "Teatre Principal - Programación",
-   "cat": "TEATRO",
-   "ini": "2026-01-02",
-   "fin": "2026-12-31",
-   "slug": "teatre-principal-programacio"
-  },
-  {
-   "titulo": "Alqueria dels moros - Visitas gratuitas",
-   "cat": "VISITAS GUIADAS",
-   "ini": "2026-11-01",
-   "fin": "2026-12-31",
-   "slug": "alqueria-dels-moros-visitas-gratuitas"
-  },
-  {
-   "titulo": "Expojove",
+   "titulo": "Paje Real",
    "cat": "NAVIDAD",
-   "ini": "2026-12-26",
-   "fin": "2027-01-04",
-   "slug": "expojove-2026-2027"
-  },
-  {
-   "titulo": "Actividades navideñas en Mercados Municipales",
-   "cat": "NAVIDAD",
-   "ini": "2027-12-05",
-   "fin": "2027-12-05",
-   "slug": "actividades-navidenas-en-mercados-municipales-26-27"
-  },
-  {
-   "titulo": "CC Alqueria d'Albors - Programación de diciembre",
-   "cat": "CINE",
-   "ini": "2026-12-01",
-   "fin": "2026-12-31",
-   "slug": "cc-alqueria-albors"
-  },
-  {
-   "titulo": "Navidad en los Centros Culturales",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-12",
-   "fin": "2027-01-13",
-   "slug": "navidad-en-los-centros-culturales-26-27"
-  },
-  {
-   "titulo": "Exposición 'Almela i Vives. Memoria de València'",
-   "cat": "EXPOSICIONES",
-   "ini": "2026-12-09",
-   "fin": "2027-02-28",
-   "slug": "exposicion-almela-i-vives"
-  },
-  {
-   "titulo": "Actividades navideñas gratuitas de Turismo",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-12",
-   "fin": "2027-01-04",
-   "slug": "actividades-navidenas-gratuitas-de-turismo-26-27"
-  },
-  {
-   "titulo": "Nadal DiverActiu 2026",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-28",
-   "fin": "2027-01-04",
-   "slug": "nadal-diveractiu-2026-27"
-  },
-  {
-   "titulo": "Programación infantil y juvenil en Navidad",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-18",
-   "fin": "2027-01-02",
-   "slug": "programaci%C3%B3n-infantil-y-juvenil-en-navidad-26-27"
-  },
-  {
-   "titulo": "Belenes municipales",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-04",
-   "fin": "2027-01-06",
-   "slug": "belenes-municipales-26-27"
+   "ini": "2026-12-24",
+   "fin": "2027-01-05",
+   "slug": "paje-real-26-27"
   },
   {
    "titulo": "Fundación Cañada Blanch – Programación cultural",
@@ -233,13 +107,6 @@
    "slug": "teatre-el-musical-programacio"
   },
   {
-   "titulo": "La Central de la Navidad",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-26",
-   "fin": "2027-01-04",
-   "slug": "la-central-del-nadal-2026-2027"
-  },
-  {
    "titulo": "Exposición 'Mujeres Leyendas del Deporte' en ExpoJove",
    "cat": "EXPOSICIONES",
    "ini": "2026-12-26",
@@ -280,6 +147,20 @@
    "ini": "2026-12-03",
    "fin": "2027-01-06",
    "slug": "la-carta-a-los-reyes-magos-26-27"
+  },
+  {
+   "titulo": "Campanadas Fin de Año",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-31",
+   "fin": "2026-12-31",
+   "slug": "campanadas-fin-de-ano-2026"
+  },
+  {
+   "titulo": "Navidad en los Museos Municipales",
+   "cat": "MUSEOS MUNICIPALES",
+   "ini": "2026-12-05",
+   "fin": "2027-01-10",
+   "slug": "navidad-en-los-museos-municipales-26-27"
   },
   {
    "titulo": "Teatro Flumen - Programación",
@@ -366,18 +247,158 @@
    "slug": "museu-de-la-mar-casa-dels-bous-visitas-guiadas-gratuitas"
   },
   {
-   "titulo": "Navidad en los Museos Municipales",
-   "cat": "MUSEOS MUNICIPALES",
-   "ini": "2026-12-05",
-   "fin": "2027-01-10",
-   "slug": "navidad-en-los-museos-municipales-26-27"
-  },
-  {
    "titulo": "Barco de la Navidad en La Marina",
    "cat": "NAVIDAD DESTACADA",
    "ini": "2026-12-05",
    "fin": "2027-01-04",
    "slug": "barco-de-la-navidad-en-la-marina-26-27"
+  },
+  {
+   "titulo": "Exposición “La Lonja que no vemos”",
+   "cat": "EXPOSICIONES",
+   "ini": "2026-12-19",
+   "fin": "2027-02-28",
+   "slug": "la-lonja-que-no-vemos"
+  },
+  {
+   "titulo": "Museo de las Ciencias - Programación",
+   "cat": "AGENDA INFANTIL",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "programacio-cultural-museu-de-les-ciencies"
+  },
+  {
+   "titulo": "Loco Club – Programación",
+   "cat": "MÚSICA",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "loco-club-programaci%C3%B3"
+  },
+  {
+   "titulo": "Centre del Carme - Programación cultural",
+   "cat": "CINE",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "programacio-cultural-centre-del-carme"
+  },
+  {
+   "titulo": "Catedral de València",
+   "cat": "VISITAS GUIADAS",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "catedral-de-valencia"
+  },
+  {
+   "titulo": "IVAC Filmoteca - Programación",
+   "cat": "CINE",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "ivac-filmoteca-programacio"
+  },
+  {
+   "titulo": "CaixaForum València - Programación cultural",
+   "cat": "CONFERENCIAS",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "programacio-cultural-caixaforum-valencia"
+  },
+  {
+   "titulo": "CC Alqueria d'Albors - Programación de diciembre",
+   "cat": "CINE",
+   "ini": "2026-12-01",
+   "fin": "2026-12-31",
+   "slug": "cc-alqueria-albors"
+  },
+  {
+   "titulo": "Actividades navideñas en Mercados Municipales",
+   "cat": "NAVIDAD",
+   "ini": "2027-12-05",
+   "fin": "2027-12-05",
+   "slug": "actividades-navidenas-en-mercados-municipales-26-27"
+  },
+  {
+   "titulo": "RUTAS DE LOS ÁRBOLES MONUMENTALES DE VALÈNCIA",
+   "cat": "RUTAS CULTURALES",
+   "ini": "2026-01-03",
+   "fin": "2026-12-31",
+   "slug": "ruta-dels-arbres-monumentals-de-valencia"
+  },
+  {
+   "titulo": "La Mutant - Programación",
+   "cat": "TEATRO",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "la-mutant-espai-d-arts-vives"
+  },
+  {
+   "titulo": "Teatre Principal - Programación",
+   "cat": "TEATRO",
+   "ini": "2026-01-02",
+   "fin": "2026-12-31",
+   "slug": "teatre-principal-programacio"
+  },
+  {
+   "titulo": "Alqueria dels moros - Visitas gratuitas",
+   "cat": "VISITAS GUIADAS",
+   "ini": "2026-11-01",
+   "fin": "2026-12-31",
+   "slug": "alqueria-dels-moros-visitas-gratuitas"
+  },
+  {
+   "titulo": "Expojove",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-26",
+   "fin": "2027-01-04",
+   "slug": "expojove-2026-2027"
+  },
+  {
+   "titulo": "Navidad en los Centros Culturales",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-12",
+   "fin": "2027-01-13",
+   "slug": "navidad-en-los-centros-culturales-26-27"
+  },
+  {
+   "titulo": "Exposición 'Almela i Vives. Memoria de València'",
+   "cat": "EXPOSICIONES",
+   "ini": "2026-12-09",
+   "fin": "2027-02-28",
+   "slug": "exposicion-almela-i-vives"
+  },
+  {
+   "titulo": "Programación infantil y juvenil en Navidad",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-18",
+   "fin": "2027-01-02",
+   "slug": "programaci%C3%B3n-infantil-y-juvenil-en-navidad-26-27"
+  },
+  {
+   "titulo": "Actividades navideñas gratuitas de Turismo",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-12",
+   "fin": "2027-01-04",
+   "slug": "actividades-navidenas-gratuitas-de-turismo-26-27"
+  },
+  {
+   "titulo": "Belenes municipales",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-04",
+   "fin": "2027-01-06",
+   "slug": "belenes-municipales-26-27"
+  },
+  {
+   "titulo": "Nadal DiverActiu 2026",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-28",
+   "fin": "2027-01-04",
+   "slug": "nadal-diveractiu-2026-27"
+  },
+  {
+   "titulo": "La Central de la Navidad",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-26",
+   "fin": "2027-01-04",
+   "slug": "la-central-del-nadal-2026-2027"
   },
   {
    "titulo": "Carme Teatre - Programación",
@@ -490,6 +511,20 @@
    "ini": "2026-12-19",
    "fin": "2027-01-06",
    "slug": "navidad-en-las-pedanias-26-27"
+  },
+  {
+   "titulo": "41ª SAN SILVESTRE POPULAR VALENCIANA 2026",
+   "cat": "DEPORTES",
+   "ini": "2026-12-30",
+   "fin": "2026-12-30",
+   "slug": "41e-edicio-de-la-sant-silvestre-popular-de-valencia-26"
+  },
+  {
+   "titulo": "CC Escorxador - Programación de invierno",
+   "cat": "ENCUENTROS",
+   "ini": "2027-01-02",
+   "fin": "2027-03-13",
+   "slug": "cc-escorxador-programacion"
   },
   {
    "titulo": "Sala de exposiciones 'Edificio del Reloj' - Programación",
