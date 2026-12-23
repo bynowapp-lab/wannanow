@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-22",
+ "leido": "2026-12-23",
  "eventos": [
   {
    "titulo": "Museo de Prehistoria de València - Actividades",
@@ -56,13 +56,6 @@
    "ini": "2026-12-17",
    "fin": "2027-03-28",
    "slug": "exposicion-genaro-lahuerta"
-  },
-  {
-   "titulo": "Paje Real",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-24",
-   "fin": "2027-01-05",
-   "slug": "paje-real-26-27"
   },
   {
    "titulo": "Fundación Cañada Blanch – Programación cultural",
@@ -128,25 +121,11 @@
    "slug": "feria-de-atracciones-de-navidad-26-27"
   },
   {
-   "titulo": "La Navidad llega a la Devesa",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-24",
-   "fin": "2027-01-05",
-   "slug": "la-navidad-llega-a-la-devesa-26-27"
-  },
-  {
    "titulo": "MERCADOS NAVIDEÑOS DE VALÈNCIA",
    "cat": "FERIAS",
    "ini": "2026-11-27",
    "fin": "2027-01-06",
    "slug": "mercados-navidenos-de-valencia-26-27"
-  },
-  {
-   "titulo": "La carta a los Reyes Magos",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-03",
-   "fin": "2027-01-06",
-   "slug": "la-carta-a-los-reyes-magos-26-27"
   },
   {
    "titulo": "Campanadas Fin de Año",
@@ -161,6 +140,20 @@
    "ini": "2026-12-05",
    "fin": "2027-01-10",
    "slug": "navidad-en-los-museos-municipales-26-27"
+  },
+  {
+   "titulo": "La Central de la Navidad",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-26",
+   "fin": "2027-01-04",
+   "slug": "la-central-del-nadal-2026-2027"
+  },
+  {
+   "titulo": "Actividades navideñas en Mercados Municipales",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-05",
+   "fin": "2027-01-02",
+   "slug": "actividades-navidenas-en-mercados-municipales-26-27"
   },
   {
    "titulo": "Teatro Flumen - Programación",
@@ -310,13 +303,6 @@
    "slug": "cc-alqueria-albors"
   },
   {
-   "titulo": "Actividades navideñas en Mercados Municipales",
-   "cat": "NAVIDAD",
-   "ini": "2027-12-05",
-   "fin": "2027-12-05",
-   "slug": "actividades-navidenas-en-mercados-municipales-26-27"
-  },
-  {
    "titulo": "RUTAS DE LOS ÁRBOLES MONUMENTALES DE VALÈNCIA",
    "cat": "RUTAS CULTURALES",
    "ini": "2026-01-03",
@@ -345,13 +331,6 @@
    "slug": "alqueria-dels-moros-visitas-gratuitas"
   },
   {
-   "titulo": "Expojove",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-26",
-   "fin": "2027-01-04",
-   "slug": "expojove-2026-2027"
-  },
-  {
    "titulo": "Navidad en los Centros Culturales",
    "cat": "NAVIDAD",
    "ini": "2026-12-12",
@@ -373,13 +352,6 @@
    "slug": "programaci%C3%B3n-infantil-y-juvenil-en-navidad-26-27"
   },
   {
-   "titulo": "Actividades navideñas gratuitas de Turismo",
-   "cat": "NAVIDAD",
-   "ini": "2026-12-12",
-   "fin": "2027-01-04",
-   "slug": "actividades-navidenas-gratuitas-de-turismo-26-27"
-  },
-  {
    "titulo": "Belenes municipales",
    "cat": "NAVIDAD",
    "ini": "2026-12-04",
@@ -394,11 +366,11 @@
    "slug": "nadal-diveractiu-2026-27"
   },
   {
-   "titulo": "La Central de la Navidad",
+   "titulo": "Actividades navideñas gratuitas de Turismo",
    "cat": "NAVIDAD",
-   "ini": "2026-12-26",
+   "ini": "2026-12-12",
    "fin": "2027-01-04",
-   "slug": "la-central-del-nadal-2026-2027"
+   "slug": "actividades-navidenas-gratuitas-de-turismo-26-27"
   },
   {
    "titulo": "Carme Teatre - Programación",
@@ -525,6 +497,27 @@
    "ini": "2027-01-02",
    "fin": "2027-03-13",
    "slug": "cc-escorxador-programacion"
+  },
+  {
+   "titulo": "Paje Real",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-24",
+   "fin": "2027-01-05",
+   "slug": "paje-real-26-27"
+  },
+  {
+   "titulo": "La Navidad llega a la Devesa",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-24",
+   "fin": "2027-01-05",
+   "slug": "la-navidad-llega-a-la-devesa-26-27"
+  },
+  {
+   "titulo": "La carta a los Reyes Magos",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-03",
+   "fin": "2027-01-06",
+   "slug": "la-carta-a-los-reyes-magos-26-27"
   },
   {
    "titulo": "Sala de exposiciones 'Edificio del Reloj' - Programación",
@@ -665,6 +658,13 @@
    "ini": "2026-12-21",
    "fin": "2026-12-27",
    "slug": "cc-aben-al-abbar-programacion"
+  },
+  {
+   "titulo": "Expojove",
+   "cat": "NAVIDAD",
+   "ini": "2026-12-26",
+   "fin": "2027-01-04",
+   "slug": "expojove-2026-2027"
   }
  ]
 }
